@@ -1247,13 +1247,23 @@
           "image": "hanumanji/Hanumanji_53.webp",
           "ring": "hanumanji/Tera-Salasar-Darbar-New-Hanuman-ji-balaji-shorts-video-New.mp3",
           "selected_utc": "2026-12-01T16:32:48.276842+00:00"
+        },
+        {
+          "image": "hanumanji/Hanuman_15.jpg",
+          "ring": "hanumanji/Sri-Anjaneyams-Naa.mp3",
+          "selected_utc": "2026-12-02T11:09:14.800406+00:00"
+        },
+        {
+          "image": "hanumanji/wp8207248.jpg",
+          "ring": "hanumanji/Hey-Bajrang-Bali-Hanuman.mp3",
+          "selected_utc": "2026-12-02T11:09:30.740890+00:00"
         }
       ],
       "last_selection": {
         "folder": "hanumanji",
-        "image": "images/hanumanji/Hanumanji_53.webp",
-        "ring": "rings/hanumanji/Tera-Salasar-Darbar-New-Hanuman-ji-balaji-shorts-video-New.mp3",
-        "selected_utc": "2026-12-01T16:32:48.276842+00:00",
+        "image": "images/hanumanji/wp8207248.jpg",
+        "ring": "rings/hanumanji/Hey-Bajrang-Bali-Hanuman.mp3",
+        "selected_utc": "2026-12-02T11:09:30.740890+00:00",
         "cycle": 0
       },
       "cycle": 0,
@@ -1461,7 +1471,9 @@
         "hanumanji/Hanuman_10.jpg|||hanumanji/Hanuman-Chalisa-Fast.mp3",
         "hanumanji/Hanumanji_06.webp|||hanumanji/Ramdut-Baldham-Ki-Babla-Mehta-Bhajan.mp3",
         "hanumanji/Hanumanji_34.webp|||hanumanji/Hanuman-Chalisa-Gulshan-Kumar.mp3",
-        "hanumanji/Hanumanji_53.webp|||hanumanji/Tera-Salasar-Darbar-New-Hanuman-ji-balaji-shorts-video-New.mp3"
+        "hanumanji/Hanumanji_53.webp|||hanumanji/Tera-Salasar-Darbar-New-Hanuman-ji-balaji-shorts-video-New.mp3",
+        "hanumanji/Hanuman_15.jpg|||hanumanji/Sri-Anjaneyams-Naa.mp3",
+        "hanumanji/wp8207248.jpg|||hanumanji/Hey-Bajrang-Bali-Hanuman.mp3"
       ],
       "history_migrated": true,
       "pair_order": [
@@ -12193,13 +12205,18 @@
           "image": "maadurga/Durga_Story_47_3D_4D_5D.webp",
           "ring": "maadurga/tu-hi-bharti-sabhi-ke-maa-bhandare-navratri-2025-96411.mp3",
           "selected_utc": "2026-12-01T16:33:12.916803+00:00"
+        },
+        {
+          "image": "maadurga/Durga_Story_29_3D_4D_5D.webp",
+          "ring": "maadurga/thumak-thumak-chotu-singh-rawna-rajasthani-96819.mp3",
+          "selected_utc": "2026-12-02T11:09:50.067371+00:00"
         }
       ],
       "last_selection": {
         "folder": "maadurga",
-        "image": "images/maadurga/Durga_Story_47_3D_4D_5D.webp",
-        "ring": "rings/maadurga/tu-hi-bharti-sabhi-ke-maa-bhandare-navratri-2025-96411.mp3",
-        "selected_utc": "2026-12-01T16:33:12.916803+00:00",
+        "image": "images/maadurga/Durga_Story_29_3D_4D_5D.webp",
+        "ring": "rings/maadurga/thumak-thumak-chotu-singh-rawna-rajasthani-96819.mp3",
+        "selected_utc": "2026-12-02T11:09:50.067371+00:00",
         "cycle": 0
       },
       "cycle": 0,
@@ -12305,7 +12322,8 @@
         "maadurga/Durga_Story_41_3D_4D_5D.webp|||maadurga/Meri-Maa-Ke-Barabar-Koi-Nahi-Jubin-Bhakti.mp3",
         "maadurga/Durga_Story_60_3D_4D_5D.webp|||maadurga/hey_naam_re_sab_se_b.mp3",
         "maadurga/Durga_Story_40_3D_4D_5D.webp|||maadurga/Meri-Maa-Ke-Barabar-Koi-Nahi-Maa.mp3",
-        "maadurga/Durga_Story_47_3D_4D_5D.webp|||maadurga/tu-hi-bharti-sabhi-ke-maa-bhandare-navratri-2025-96411.mp3"
+        "maadurga/Durga_Story_47_3D_4D_5D.webp|||maadurga/tu-hi-bharti-sabhi-ke-maa-bhandare-navratri-2025-96411.mp3",
+        "maadurga/Durga_Story_29_3D_4D_5D.webp|||maadurga/thumak-thumak-chotu-singh-rawna-rajasthani-96819.mp3"
       ],
       "history_migrated": true,
       "pair_order": [],
@@ -12962,13 +12980,18 @@
           "image": "shreekrishna/Shree_Krishna_25_4D5D6D.webp",
           "ring": "shreekrishna/Krishna-Flute-Music.mp3",
           "selected_utc": "2026-12-01T16:33:27.909739+00:00"
+        },
+        {
+          "image": "shreekrishna/Shree_Krishna_22_4D5D6D.webp",
+          "ring": "shreekrishna/rasiya-ko-naar-banao-ri-indresh-upadhyay-ji-bhakti-105016.mp3",
+          "selected_utc": "2026-12-02T11:10:29.047982+00:00"
         }
       ],
       "last_selection": {
         "folder": "shreekrishna",
-        "image": "images/shreekrishna/Shree_Krishna_25_4D5D6D.webp",
-        "ring": "rings/shreekrishna/Krishna-Flute-Music.mp3",
-        "selected_utc": "2026-12-01T16:33:27.909739+00:00",
+        "image": "images/shreekrishna/Shree_Krishna_22_4D5D6D.webp",
+        "ring": "rings/shreekrishna/rasiya-ko-naar-banao-ri-indresh-upadhyay-ji-bhakti-105016.mp3",
+        "selected_utc": "2026-12-02T11:10:29.047982+00:00",
         "cycle": 0
       },
       "cycle": 0,
@@ -13096,7 +13119,8 @@
         "shreekrishna/Shree_Krishna_29.jpg|||shreekrishna/krishna_flute.mp3",
         "shreekrishna/Shree_Krishna_16.jpg|||shreekrishna/Vajvito-Pava-Krushna-Murari.mp3",
         "shreekrishna/Krishna and Arjuna at Sunrise.png|||shreekrishna/shri_krishna (2).mp3",
-        "shreekrishna/Shree_Krishna_25_4D5D6D.webp|||shreekrishna/Krishna-Flute-Music.mp3"
+        "shreekrishna/Shree_Krishna_25_4D5D6D.webp|||shreekrishna/Krishna-Flute-Music.mp3",
+        "shreekrishna/Shree_Krishna_22_4D5D6D.webp|||shreekrishna/rasiya-ko-naar-banao-ri-indresh-upadhyay-ji-bhakti-105016.mp3"
       ],
       "history_migrated": true,
       "pair_order": [
@@ -21280,13 +21304,18 @@
           "image": "shyambaba/shree_shyam_image_6.jpg",
           "ring": "shyambaba/yahi-thehra-hu-mere-shyam-ye-charcha-hai.mp3",
           "selected_utc": "2026-12-01T16:33:35.993130+00:00"
+        },
+        {
+          "image": "shyambaba/11109657.jpg",
+          "ring": "shyambaba/mera-shyam-aa-jata-mere-samne.mp3",
+          "selected_utc": "2026-12-02T11:11:01.814774+00:00"
         }
       ],
       "last_selection": {
         "folder": "shyambaba",
-        "image": "images/shyambaba/shree_shyam_image_6.jpg",
-        "ring": "rings/shyambaba/yahi-thehra-hu-mere-shyam-ye-charcha-hai.mp3",
-        "selected_utc": "2026-12-01T16:33:35.993130+00:00",
+        "image": "images/shyambaba/11109657.jpg",
+        "ring": "rings/shyambaba/mera-shyam-aa-jata-mere-samne.mp3",
+        "selected_utc": "2026-12-02T11:11:01.814774+00:00",
         "cycle": 0
       },
       "cycle": 0,
@@ -21392,7 +21421,8 @@
         "shyambaba/Shyam_Baba_44_4D_5D_6D.webp|||shyambaba/ucho-rakh-nishan-shyam-ko.mp3",
         "shyambaba/Devotional Khatu Shyam Shrine in Gold-5.png|||shyambaba/jis-ghar-me-khatu-wale-ki.mp3",
         "shyambaba/Shyam_Baba_30_4D_5D_6D.webp|||shyambaba/mere-khatu-wale-shyam-mere-sanware.mp3",
-        "shyambaba/shree_shyam_image_6.jpg|||shyambaba/yahi-thehra-hu-mere-shyam-ye-charcha-hai.mp3"
+        "shyambaba/shree_shyam_image_6.jpg|||shyambaba/yahi-thehra-hu-mere-shyam-ye-charcha-hai.mp3",
+        "shyambaba/11109657.jpg|||shyambaba/mera-shyam-aa-jata-mere-samne.mp3"
       ],
       "history_migrated": true
     }
