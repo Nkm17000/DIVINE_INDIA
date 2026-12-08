@@ -1357,13 +1357,23 @@
           "image": "hanumanji/Hanuman_05.jpg",
           "ring": "hanumanji/Hanuman-Chalisa-Gulshan-Kumar.mp3",
           "selected_utc": "2026-12-08T02:29:34.078736+00:00"
+        },
+        {
+          "image": "hanumanji/Hanumanji_48.webp",
+          "ring": "hanumanji/Puri-Sada-Hi-Hamari-Har-Aas-Karna.mp3",
+          "selected_utc": "2026-12-08T11:11:32.694961+00:00"
+        },
+        {
+          "image": "hanumanji/Hanumanji_47.webp",
+          "ring": "hanumanji/Agam-Epic-Hanuman-Chalisa.mp3",
+          "selected_utc": "2026-12-08T11:11:52.458735+00:00"
         }
       ],
       "last_selection": {
         "folder": "hanumanji",
-        "image": "images/hanumanji/Hanuman_05.jpg",
-        "ring": "rings/hanumanji/Hanuman-Chalisa-Gulshan-Kumar.mp3",
-        "selected_utc": "2026-12-08T02:29:34.078736+00:00",
+        "image": "images/hanumanji/Hanumanji_47.webp",
+        "ring": "rings/hanumanji/Agam-Epic-Hanuman-Chalisa.mp3",
+        "selected_utc": "2026-12-08T11:11:52.458735+00:00",
         "cycle": 0
       },
       "cycle": 0,
@@ -1593,7 +1603,9 @@
         "hanumanji/Hanuman_06.jpg|||hanumanji/Rama-Rama-Ratte-Ratte-Chodunga-Ye-Duniya.mp3",
         "hanumanji/Hanumanji_46.webp|||hanumanji/dheere-dheere-Ram-Ji-ka-Sath-chahie.mp3",
         "hanumanji/Hanumanji_23.webp|||hanumanji/Aaj-Hanuman-Jayanti-Hai-Lakhbir-Singh-Lakha.mp3",
-        "hanumanji/Hanuman_05.jpg|||hanumanji/Hanuman-Chalisa-Gulshan-Kumar.mp3"
+        "hanumanji/Hanuman_05.jpg|||hanumanji/Hanuman-Chalisa-Gulshan-Kumar.mp3",
+        "hanumanji/Hanumanji_48.webp|||hanumanji/Puri-Sada-Hi-Hamari-Har-Aas-Karna.mp3",
+        "hanumanji/Hanumanji_47.webp|||hanumanji/Agam-Epic-Hanuman-Chalisa.mp3"
       ],
       "history_migrated": true,
       "pair_order": [
@@ -12380,13 +12392,18 @@
           "image": "maadurga/Durga_Story_39_3D_4D_5D.webp",
           "ring": "maadurga/aaye-navratre-mata-ke-navratri-2025-96370.mp3",
           "selected_utc": "2026-12-08T02:29:51.051476+00:00"
+        },
+        {
+          "image": "maadurga/Durga_Story_16_3D_4D_5D.webp",
+          "ring": "maadurga/sada-hoti-hai-jay-jaikar-man-ki-mandir-me-029.mp3",
+          "selected_utc": "2026-12-08T11:12:24.058405+00:00"
         }
       ],
       "last_selection": {
         "folder": "maadurga",
-        "image": "images/maadurga/Durga_Story_39_3D_4D_5D.webp",
-        "ring": "rings/maadurga/aaye-navratre-mata-ke-navratri-2025-96370.mp3",
-        "selected_utc": "2026-12-08T02:29:51.051476+00:00",
+        "image": "images/maadurga/Durga_Story_16_3D_4D_5D.webp",
+        "ring": "rings/maadurga/sada-hoti-hai-jay-jaikar-man-ki-mandir-me-029.mp3",
+        "selected_utc": "2026-12-08T11:12:24.058405+00:00",
         "cycle": 0
       },
       "cycle": 0,
@@ -12503,7 +12520,8 @@
         "maadurga/image_20261013_165551_1.webp|||maadurga/Aigiri-nandini-maa-durga.mp3",
         "maadurga/image_20261013_165552.webp|||maadurga/sada-hoti-hai-jay-jaikar-man-ki-mandir-me-031.mp3",
         "maadurga/Durga_Story_33_3D_4D_5D.webp|||maadurga/leke-pooja-ki-thali-suresh-wadekar-bhakti-96834.mp3",
-        "maadurga/Durga_Story_39_3D_4D_5D.webp|||maadurga/aaye-navratre-mata-ke-navratri-2025-96370.mp3"
+        "maadurga/Durga_Story_39_3D_4D_5D.webp|||maadurga/aaye-navratre-mata-ke-navratri-2025-96370.mp3",
+        "maadurga/Durga_Story_16_3D_4D_5D.webp|||maadurga/sada-hoti-hai-jay-jaikar-man-ki-mandir-me-029.mp3"
       ],
       "history_migrated": true,
       "pair_order": [],
@@ -13215,13 +13233,18 @@
           "image": "shreekrishna/Shree_Krishna_05_4D5D6D.webp",
           "ring": "shreekrishna/Madhava-Mamava-Deva-Krishna.mp3",
           "selected_utc": "2026-12-08T02:30:21.752904+00:00"
+        },
+        {
+          "image": "shreekrishna/Shree_Krishna_22.jpg",
+          "ring": "shreekrishna/ik_arj_meri.mp3",
+          "selected_utc": "2026-12-08T11:12:48.138523+00:00"
         }
       ],
       "last_selection": {
         "folder": "shreekrishna",
-        "image": "images/shreekrishna/Shree_Krishna_05_4D5D6D.webp",
-        "ring": "rings/shreekrishna/Madhava-Mamava-Deva-Krishna.mp3",
-        "selected_utc": "2026-12-08T02:30:21.752904+00:00",
+        "image": "images/shreekrishna/Shree_Krishna_22.jpg",
+        "ring": "rings/shreekrishna/ik_arj_meri.mp3",
+        "selected_utc": "2026-12-08T11:12:48.138523+00:00",
         "cycle": 0
       },
       "cycle": 0,
@@ -13360,7 +13383,8 @@
         "shreekrishna/Shree_Krishna_20_4D5D6D.webp|||shreekrishna/sanwariya-thari-kripa-re-bade.mp3",
         "shreekrishna/Krishna’s Dance on Kaliya’s Hoods.png|||shreekrishna/Mera-Shyam-Aa-Jata-Mere-Samne-026.mp3",
         "shreekrishna/Shree_Krishna_10.jpg|||shreekrishna/Kan-kya-gotu-krishana.mp3",
-        "shreekrishna/Shree_Krishna_05_4D5D6D.webp|||shreekrishna/Madhava-Mamava-Deva-Krishna.mp3"
+        "shreekrishna/Shree_Krishna_05_4D5D6D.webp|||shreekrishna/Madhava-Mamava-Deva-Krishna.mp3",
+        "shreekrishna/Shree_Krishna_22.jpg|||shreekrishna/ik_arj_meri.mp3"
       ],
       "history_migrated": true,
       "pair_order": [
@@ -21599,13 +21623,18 @@
           "image": "shyambaba/Shyam_Baba_16_4D_5D_6D.webp",
           "ring": "shyambaba/waha-shyam-ka-pehra-rehta-hai.mp3",
           "selected_utc": "2026-12-08T02:31:02.460811+00:00"
+        },
+        {
+          "image": "shyambaba/Ornate Khatu Shyam Temple Shrine-10.png",
+          "ring": "shyambaba/yahi-thehra-hu-mere-shyam-ye-charcha-hai.mp3",
+          "selected_utc": "2026-12-08T11:13:06.488763+00:00"
         }
       ],
       "last_selection": {
         "folder": "shyambaba",
-        "image": "images/shyambaba/Shyam_Baba_16_4D_5D_6D.webp",
-        "ring": "rings/shyambaba/waha-shyam-ka-pehra-rehta-hai.mp3",
-        "selected_utc": "2026-12-08T02:31:02.460811+00:00",
+        "image": "images/shyambaba/Ornate Khatu Shyam Temple Shrine-10.png",
+        "ring": "rings/shyambaba/yahi-thehra-hu-mere-shyam-ye-charcha-hai.mp3",
+        "selected_utc": "2026-12-08T11:13:06.488763+00:00",
         "cycle": 0
       },
       "cycle": 0,
@@ -21722,7 +21751,8 @@
         "shyambaba/Khatu_Shyam_0033.png|||shyambaba/sanwariyo-hai-seth-mari-radha-ji.mp3",
         "shyambaba/Khatu_Shyam_0122.png|||shyambaba/hare-ka-sahara-khatu-shyam-hamara.mp3",
         "shyambaba/shree_shyam_image_2.jpg|||shyambaba/khatu-wale-shyam-ji-kamal-ho-gya.mp3",
-        "shyambaba/Shyam_Baba_16_4D_5D_6D.webp|||shyambaba/waha-shyam-ka-pehra-rehta-hai.mp3"
+        "shyambaba/Shyam_Baba_16_4D_5D_6D.webp|||shyambaba/waha-shyam-ka-pehra-rehta-hai.mp3",
+        "shyambaba/Ornate Khatu Shyam Temple Shrine-10.png|||shyambaba/yahi-thehra-hu-mere-shyam-ye-charcha-hai.mp3"
       ],
       "history_migrated": true
     }
