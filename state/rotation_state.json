@@ -1387,13 +1387,23 @@
           "image": "hanumanji/Hanumanji_21.webp",
           "ring": "hanumanji/Keejo-Kesari-Ke-Laal-Dj-Remix.mp3",
           "selected_utc": "2026-12-09T11:54:00.308420+00:00"
+        },
+        {
+          "image": "hanumanji/Hanuman_20.jpg",
+          "ring": "hanumanji/Lal-Langoto-Hath-Me-Soto-Rasraj-Ji-Maharaj.mp3",
+          "selected_utc": "2026-12-10T03:30:12.955664+00:00"
+        },
+        {
+          "image": "hanumanji/Hanumanji_01.webp",
+          "ring": "hanumanji/Bajrang-Baan-Lofi-Slowed-Reverb.mp3",
+          "selected_utc": "2026-12-10T03:30:32.318079+00:00"
         }
       ],
       "last_selection": {
         "folder": "hanumanji",
-        "image": "images/hanumanji/Hanumanji_21.webp",
-        "ring": "rings/hanumanji/Keejo-Kesari-Ke-Laal-Dj-Remix.mp3",
-        "selected_utc": "2026-12-09T11:54:00.308420+00:00",
+        "image": "images/hanumanji/Hanumanji_01.webp",
+        "ring": "rings/hanumanji/Bajrang-Baan-Lofi-Slowed-Reverb.mp3",
+        "selected_utc": "2026-12-10T03:30:32.318079+00:00",
         "cycle": 0
       },
       "cycle": 0,
@@ -1629,7 +1639,9 @@
         "hanumanji/Hanumanji_34.webp|||hanumanji/Lal-Langote-Me-Janme-Hamare-Veer-Hanuman.mp3",
         "hanumanji/Hanuman_17.jpg|||hanumanji/Veer-Hanumana-Ati-Balwana-Rasraj-Ji-Maharaj-Lofi-Version.mp3",
         "hanumanji/wp2610454.jpg|||hanumanji/Mangal-Ko-Janme-Mangal-Hi-Karte.mp3",
-        "hanumanji/Hanumanji_21.webp|||hanumanji/Keejo-Kesari-Ke-Laal-Dj-Remix.mp3"
+        "hanumanji/Hanumanji_21.webp|||hanumanji/Keejo-Kesari-Ke-Laal-Dj-Remix.mp3",
+        "hanumanji/Hanuman_20.jpg|||hanumanji/Lal-Langoto-Hath-Me-Soto-Rasraj-Ji-Maharaj.mp3",
+        "hanumanji/Hanumanji_01.webp|||hanumanji/Bajrang-Baan-Lofi-Slowed-Reverb.mp3"
       ],
       "history_migrated": true,
       "pair_order": [
@@ -12431,13 +12443,18 @@
           "image": "maadurga/Durga_Story_49_3D_4D_5D.webp",
           "ring": "maadurga/hey_naam_re_sab_se_b.mp3",
           "selected_utc": "2026-12-09T11:54:22.768014+00:00"
+        },
+        {
+          "image": "maadurga/Durga_Story_07_3D_4D_5D.webp",
+          "ring": "maadurga/jagmag-jyot-jale-shahnaaz-akhtar-navratri-2025-96421.mp3",
+          "selected_utc": "2026-12-10T03:30:55.788427+00:00"
         }
       ],
       "last_selection": {
         "folder": "maadurga",
-        "image": "images/maadurga/Durga_Story_49_3D_4D_5D.webp",
-        "ring": "rings/maadurga/hey_naam_re_sab_se_b.mp3",
-        "selected_utc": "2026-12-09T11:54:22.768014+00:00",
+        "image": "images/maadurga/Durga_Story_07_3D_4D_5D.webp",
+        "ring": "rings/maadurga/jagmag-jyot-jale-shahnaaz-akhtar-navratri-2025-96421.mp3",
+        "selected_utc": "2026-12-10T03:30:55.788427+00:00",
         "cycle": 0
       },
       "cycle": 0,
@@ -12557,7 +12574,8 @@
         "maadurga/Durga_Story_39_3D_4D_5D.webp|||maadurga/aaye-navratre-mata-ke-navratri-2025-96370.mp3",
         "maadurga/Durga_Story_16_3D_4D_5D.webp|||maadurga/sada-hoti-hai-jay-jaikar-man-ki-mandir-me-029.mp3",
         "maadurga/Maa_Durga_0002.jpg|||maadurga/Koi-bhet-karega-chunri-koi-lagaye-ga-tilk-shinduri.mp3",
-        "maadurga/Durga_Story_49_3D_4D_5D.webp|||maadurga/hey_naam_re_sab_se_b.mp3"
+        "maadurga/Durga_Story_49_3D_4D_5D.webp|||maadurga/hey_naam_re_sab_se_b.mp3",
+        "maadurga/Durga_Story_07_3D_4D_5D.webp|||maadurga/jagmag-jyot-jale-shahnaaz-akhtar-navratri-2025-96421.mp3"
       ],
       "history_migrated": true,
       "pair_order": [],
@@ -13284,13 +13302,18 @@
           "image": "shreekrishna/Shree_Krishna_15.jpg",
           "ring": "shreekrishna/krishna_flute.mp3",
           "selected_utc": "2026-12-09T11:54:45.441261+00:00"
+        },
+        {
+          "image": "shreekrishna/Baby Krishna, the Butter Thief.png",
+          "ring": "shreekrishna/Madhav.mp3",
+          "selected_utc": "2026-12-10T03:31:25.583692+00:00"
         }
       ],
       "last_selection": {
         "folder": "shreekrishna",
-        "image": "images/shreekrishna/Shree_Krishna_15.jpg",
-        "ring": "rings/shreekrishna/krishna_flute.mp3",
-        "selected_utc": "2026-12-09T11:54:45.441261+00:00",
+        "image": "images/shreekrishna/Baby Krishna, the Butter Thief.png",
+        "ring": "rings/shreekrishna/Madhav.mp3",
+        "selected_utc": "2026-12-10T03:31:25.583692+00:00",
         "cycle": 0
       },
       "cycle": 0,
@@ -13432,7 +13455,8 @@
         "shreekrishna/Shree_Krishna_05_4D5D6D.webp|||shreekrishna/Madhava-Mamava-Deva-Krishna.mp3",
         "shreekrishna/Shree_Krishna_22.jpg|||shreekrishna/ik_arj_meri.mp3",
         "shreekrishna/Krishna’s Enchanted Vrindavan Sunset (1).png|||shreekrishna/Vajvito-Pava-Krushna-Murari.mp3",
-        "shreekrishna/Shree_Krishna_15.jpg|||shreekrishna/krishna_flute.mp3"
+        "shreekrishna/Shree_Krishna_15.jpg|||shreekrishna/krishna_flute.mp3",
+        "shreekrishna/Baby Krishna, the Butter Thief.png|||shreekrishna/Madhav.mp3"
       ],
       "history_migrated": true,
       "pair_order": [
@@ -21686,13 +21710,18 @@
           "image": "shyambaba/Shyam_Baba_03_4D_5D_6D.webp",
           "ring": "shyambaba/hum-tumhare-tum-hamare-baba-darash-dikhao.mp3",
           "selected_utc": "2026-12-09T11:55:00.328644+00:00"
+        },
+        {
+          "image": "shyambaba/11109647.jpg",
+          "ring": "shyambaba/kabhi-ruthana-na-mujhse-shyam.mp3",
+          "selected_utc": "2026-12-10T03:32:06.618659+00:00"
         }
       ],
       "last_selection": {
         "folder": "shyambaba",
-        "image": "images/shyambaba/Shyam_Baba_03_4D_5D_6D.webp",
-        "ring": "rings/shyambaba/hum-tumhare-tum-hamare-baba-darash-dikhao.mp3",
-        "selected_utc": "2026-12-09T11:55:00.328644+00:00",
+        "image": "images/shyambaba/11109647.jpg",
+        "ring": "rings/shyambaba/kabhi-ruthana-na-mujhse-shyam.mp3",
+        "selected_utc": "2026-12-10T03:32:06.618659+00:00",
         "cycle": 0
       },
       "cycle": 0,
@@ -21812,7 +21841,8 @@
         "shyambaba/Shyam_Baba_16_4D_5D_6D.webp|||shyambaba/waha-shyam-ka-pehra-rehta-hai.mp3",
         "shyambaba/Ornate Khatu Shyam Temple Shrine-10.png|||shyambaba/yahi-thehra-hu-mere-shyam-ye-charcha-hai.mp3",
         "shyambaba/Shyam_Baba_49_4D_5D_6D.webp|||shyambaba/shyama-preet-main-tose-laga-baitha-hoon.mp3",
-        "shyambaba/Shyam_Baba_03_4D_5D_6D.webp|||shyambaba/hum-tumhare-tum-hamare-baba-darash-dikhao.mp3"
+        "shyambaba/Shyam_Baba_03_4D_5D_6D.webp|||shyambaba/hum-tumhare-tum-hamare-baba-darash-dikhao.mp3",
+        "shyambaba/11109647.jpg|||shyambaba/kabhi-ruthana-na-mujhse-shyam.mp3"
       ],
       "history_migrated": true
     }
