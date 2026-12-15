@@ -1497,13 +1497,23 @@
           "image": "hanumanji/2822855.jpg",
           "ring": "hanumanji/Om-Dakshin-Mukhay-Mantra.mp3",
           "selected_utc": "2026-12-15T10:16:45.401806+00:00"
+        },
+        {
+          "image": "hanumanji/Hanumanji_48.webp",
+          "ring": "hanumanji/Tum-Apni-Gada-Chalao-Na-Lakhbir-Singh-Lakha-Bhajan.mp3",
+          "selected_utc": "2026-12-15T19:47:49.226255+00:00"
+        },
+        {
+          "image": "hanumanji/15739156.webp",
+          "ring": "hanumanji/Main-To-Ho-Gaya-Tha-Bada-Majboor-Balaji.mp3",
+          "selected_utc": "2026-12-15T19:48:13.838443+00:00"
         }
       ],
       "last_selection": {
         "folder": "hanumanji",
-        "image": "images/hanumanji/2822855.jpg",
-        "ring": "rings/hanumanji/Om-Dakshin-Mukhay-Mantra.mp3",
-        "selected_utc": "2026-12-15T10:16:45.401806+00:00",
+        "image": "images/hanumanji/15739156.webp",
+        "ring": "rings/hanumanji/Main-To-Ho-Gaya-Tha-Bada-Majboor-Balaji.mp3",
+        "selected_utc": "2026-12-15T19:48:13.838443+00:00",
         "cycle": 0
       },
       "cycle": 0,
@@ -1761,7 +1771,9 @@
         "hanumanji/wp2610458.jpg|||hanumanji/Ab-Daya-Karo-Bajrangbali-Dj-Remix.mp3",
         "hanumanji/Hanumanji_14.webp|||hanumanji/Hanuman-Ji-031.mp3",
         "hanumanji/Hanuman_23.jpg|||hanumanji/Ram-Ram-Jai-Ram.mp3",
-        "hanumanji/2822855.jpg|||hanumanji/Om-Dakshin-Mukhay-Mantra.mp3"
+        "hanumanji/2822855.jpg|||hanumanji/Om-Dakshin-Mukhay-Mantra.mp3",
+        "hanumanji/Hanumanji_48.webp|||hanumanji/Tum-Apni-Gada-Chalao-Na-Lakhbir-Singh-Lakha-Bhajan.mp3",
+        "hanumanji/15739156.webp|||hanumanji/Main-To-Ho-Gaya-Tha-Bada-Majboor-Balaji.mp3"
       ],
       "history_migrated": true,
       "pair_order": [
@@ -12618,13 +12630,18 @@
           "image": "maadurga/image_20261013_165351.webp",
           "ring": "maadurga/tu-hi-bharti-sabhi-ke-maa-bhandare-navratri-2025-96411.mp3",
           "selected_utc": "2026-12-15T10:17:06.546561+00:00"
+        },
+        {
+          "image": "maadurga/Durga_Story_35_3D_4D_5D.webp",
+          "ring": "maadurga/Ab-Meri-Bhi-Suno-Hey-Maat-Bhawani.mp3",
+          "selected_utc": "2026-12-15T19:48:30.382587+00:00"
         }
       ],
       "last_selection": {
         "folder": "maadurga",
-        "image": "images/maadurga/image_20261013_165351.webp",
-        "ring": "rings/maadurga/tu-hi-bharti-sabhi-ke-maa-bhandare-navratri-2025-96411.mp3",
-        "selected_utc": "2026-12-15T10:17:06.546561+00:00",
+        "image": "images/maadurga/Durga_Story_35_3D_4D_5D.webp",
+        "ring": "rings/maadurga/Ab-Meri-Bhi-Suno-Hey-Maat-Bhawani.mp3",
+        "selected_utc": "2026-12-15T19:48:30.382587+00:00",
         "cycle": 0
       },
       "cycle": 0,
@@ -12755,7 +12772,8 @@
         "maadurga/image_20261013_165602.webp|||maadurga/Paap-Kat-Jaye-Maa-Ke-Charan-Chune-Se.mp3",
         "maadurga/wp5214755.jpg|||maadurga/sada-hoti-hai-jay-jaikar-man-ki-mandir-me-031.mp3",
         "maadurga/image_20261013_165503.webp|||maadurga/tere-haan-gulam-daatiye-96820.mp3",
-        "maadurga/image_20261013_165351.webp|||maadurga/tu-hi-bharti-sabhi-ke-maa-bhandare-navratri-2025-96411.mp3"
+        "maadurga/image_20261013_165351.webp|||maadurga/tu-hi-bharti-sabhi-ke-maa-bhandare-navratri-2025-96411.mp3",
+        "maadurga/Durga_Story_35_3D_4D_5D.webp|||maadurga/Ab-Meri-Bhi-Suno-Hey-Maat-Bhawani.mp3"
       ],
       "history_migrated": true,
       "pair_order": [],
@@ -13537,13 +13555,18 @@
           "image": "shreekrishna/Shree_Krishna_48_4D5D6D_image_20261013_184116_1.webp",
           "ring": "shreekrishna/Mujhe-Rass-Aa-Gaya-Tere-Dar-Pe-Sar-Jhukana.mp3",
           "selected_utc": "2026-12-15T10:17:24.916202+00:00"
+        },
+        {
+          "image": "shreekrishna/Krishna Shields the Forest Herd.png",
+          "ring": "shreekrishna/us-basuri-Wale-ki-bhajanus-basuri-wale-ki-us-basuri-wale-ki.mp3",
+          "selected_utc": "2026-12-15T19:48:47.600492+00:00"
         }
       ],
       "last_selection": {
         "folder": "shreekrishna",
-        "image": "images/shreekrishna/Shree_Krishna_48_4D5D6D_image_20261013_184116_1.webp",
-        "ring": "rings/shreekrishna/Mujhe-Rass-Aa-Gaya-Tere-Dar-Pe-Sar-Jhukana.mp3",
-        "selected_utc": "2026-12-15T10:17:24.916202+00:00",
+        "image": "images/shreekrishna/Krishna Shields the Forest Herd.png",
+        "ring": "rings/shreekrishna/us-basuri-Wale-ki-bhajanus-basuri-wale-ki-us-basuri-wale-ki.mp3",
+        "selected_utc": "2026-12-15T19:48:47.600492+00:00",
         "cycle": 0
       },
       "cycle": 0,
@@ -13696,7 +13719,8 @@
         "shreekrishna/Shree_Krishna_35.jpg|||shreekrishna/jab-se-mila-hai-kanha.mp3",
         "shreekrishna/Shree_Krishna_30.jpg|||shreekrishna/Shyam-Shyam-Karke-Duniya-Bawri-Si-Hori-020.mp3",
         "shreekrishna/Shree_Krishna_17_4D5D6D.webp|||shreekrishna/Meri-aankhon-mein-Hai-Krishna-Krishna.mp3",
-        "shreekrishna/Shree_Krishna_48_4D5D6D_image_20261013_184116_1.webp|||shreekrishna/Mujhe-Rass-Aa-Gaya-Tere-Dar-Pe-Sar-Jhukana.mp3"
+        "shreekrishna/Shree_Krishna_48_4D5D6D_image_20261013_184116_1.webp|||shreekrishna/Mujhe-Rass-Aa-Gaya-Tere-Dar-Pe-Sar-Jhukana.mp3",
+        "shreekrishna/Krishna Shields the Forest Herd.png|||shreekrishna/us-basuri-Wale-ki-bhajanus-basuri-wale-ki-us-basuri-wale-ki.mp3"
       ],
       "history_migrated": true,
       "pair_order": [
@@ -22005,13 +22029,18 @@
           "image": "shyambaba/Shyam_Baba_43_4D_5D_6D.webp",
           "ring": "shyambaba/door-se-aaya-baba-dham-tere-khatu.mp3",
           "selected_utc": "2026-12-15T10:17:55.440126+00:00"
+        },
+        {
+          "image": "shyambaba/Shyam_Baba_21_4D_5D_6D.webp",
+          "ring": "shyambaba/teen-baan-ke-dhari-download.mp3",
+          "selected_utc": "2026-12-15T19:49:08.408430+00:00"
         }
       ],
       "last_selection": {
         "folder": "shyambaba",
-        "image": "images/shyambaba/Shyam_Baba_43_4D_5D_6D.webp",
-        "ring": "rings/shyambaba/door-se-aaya-baba-dham-tere-khatu.mp3",
-        "selected_utc": "2026-12-15T10:17:55.440126+00:00",
+        "image": "images/shyambaba/Shyam_Baba_21_4D_5D_6D.webp",
+        "ring": "rings/shyambaba/teen-baan-ke-dhari-download.mp3",
+        "selected_utc": "2026-12-15T19:49:08.408430+00:00",
         "cycle": 0
       },
       "cycle": 0,
@@ -22142,7 +22171,8 @@
         "shyambaba/9470142.jpg|||shyambaba/tere-hote-hue-sarkar-nahin-ho-sakti-meri-har.mp3",
         "shyambaba/Shyam_Baba_50_4D_5D_6D.webp|||shyambaba/sanwariyo-hai-seth-mari-radha-ji.mp3",
         "shyambaba/Khatu_Shyam_0017.png|||shyambaba/shyama-preet-main-tose-laga-baitha-hoon.mp3",
-        "shyambaba/Shyam_Baba_43_4D_5D_6D.webp|||shyambaba/door-se-aaya-baba-dham-tere-khatu.mp3"
+        "shyambaba/Shyam_Baba_43_4D_5D_6D.webp|||shyambaba/door-se-aaya-baba-dham-tere-khatu.mp3",
+        "shyambaba/Shyam_Baba_21_4D_5D_6D.webp|||shyambaba/teen-baan-ke-dhari-download.mp3"
       ],
       "history_migrated": true
     }
