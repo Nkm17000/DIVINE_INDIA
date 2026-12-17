@@ -1547,13 +1547,23 @@
           "image": "hanumanji/Hanumanji_44.webp",
           "ring": "hanumanji/Kejo-Kesari-Ke-Lal-Lakhbir-Singh-Lakha-Bhakti.mp3",
           "selected_utc": "2026-12-17T06:27:45.472554+00:00"
+        },
+        {
+          "image": "hanumanji/Hanumanji_22.webp",
+          "ring": "hanumanji/Hanumanta-Parth-Gandhi-Bhrigu-Parashar-Bhakti.mp3",
+          "selected_utc": "2026-12-17T18:00:40.861581+00:00"
+        },
+        {
+          "image": "hanumanji/Hanumanji_28.webp",
+          "ring": "hanumanji/Aarti-Kije-Hanuman-Lala-Ki-Lakhbir-Singh-Lakha-Bhakti.mp3",
+          "selected_utc": "2026-12-17T18:01:11.116442+00:00"
         }
       ],
       "last_selection": {
         "folder": "hanumanji",
-        "image": "images/hanumanji/Hanumanji_44.webp",
-        "ring": "rings/hanumanji/Kejo-Kesari-Ke-Lal-Lakhbir-Singh-Lakha-Bhakti.mp3",
-        "selected_utc": "2026-12-17T06:27:45.472554+00:00",
+        "image": "images/hanumanji/Hanumanji_28.webp",
+        "ring": "rings/hanumanji/Aarti-Kije-Hanuman-Lala-Ki-Lakhbir-Singh-Lakha-Bhakti.mp3",
+        "selected_utc": "2026-12-17T18:01:11.116442+00:00",
         "cycle": 0
       },
       "cycle": 0,
@@ -1821,7 +1831,9 @@
         "hanumanji/Hanuman_10.jpg|||hanumanji/Sri-Anjaneyams-Naa.mp3",
         "hanumanji/Hanuman_03.jpg|||hanumanji/Mangal-Ko-Janme-Mangal-Hi-Karte.mp3",
         "hanumanji/Hanumanji_05.webp|||hanumanji/Sitram-Hanuman-Bageshwar-Dham-Sarkar-Bhajan.mp3",
-        "hanumanji/Hanumanji_44.webp|||hanumanji/Kejo-Kesari-Ke-Lal-Lakhbir-Singh-Lakha-Bhakti.mp3"
+        "hanumanji/Hanumanji_44.webp|||hanumanji/Kejo-Kesari-Ke-Lal-Lakhbir-Singh-Lakha-Bhakti.mp3",
+        "hanumanji/Hanumanji_22.webp|||hanumanji/Hanumanta-Parth-Gandhi-Bhrigu-Parashar-Bhakti.mp3",
+        "hanumanji/Hanumanji_28.webp|||hanumanji/Aarti-Kije-Hanuman-Lala-Ki-Lakhbir-Singh-Lakha-Bhakti.mp3"
       ],
       "history_migrated": true,
       "pair_order": [
@@ -12703,13 +12715,18 @@
           "image": "maadurga/Durga_Story_54_3D_4D_5D.webp",
           "ring": "maadurga/Koi-bhet-karega-chunri-koi-lagaye-ga-tilk-shinduri.mp3",
           "selected_utc": "2026-12-17T06:28:20.225612+00:00"
+        },
+        {
+          "image": "maadurga/Durga_Story_28_3D_4D_5D.webp",
+          "ring": "maadurga/Meri-Maa-Ke-Barabar-Koi-Nahi-Maa.mp3",
+          "selected_utc": "2026-12-17T18:01:39.701037+00:00"
         }
       ],
       "last_selection": {
         "folder": "maadurga",
-        "image": "images/maadurga/Durga_Story_54_3D_4D_5D.webp",
-        "ring": "rings/maadurga/Koi-bhet-karega-chunri-koi-lagaye-ga-tilk-shinduri.mp3",
-        "selected_utc": "2026-12-17T06:28:20.225612+00:00",
+        "image": "images/maadurga/Durga_Story_28_3D_4D_5D.webp",
+        "ring": "rings/maadurga/Meri-Maa-Ke-Barabar-Koi-Nahi-Maa.mp3",
+        "selected_utc": "2026-12-17T18:01:39.701037+00:00",
         "cycle": 0
       },
       "cycle": 0,
@@ -12845,7 +12862,8 @@
         "maadurga/wp6818225.jpg|||maadurga/leke-pooja-ki-thali-manan-bhardwaj-sneha-shankar-bhakti-96833.mp3",
         "maadurga/Durga_Story_03_3D_4D_5D.webp|||maadurga/ajab_hai_teri_maya.mp3",
         "maadurga/Durga_Story_48_3D_4D_5D.webp|||maadurga/maa_durga_mantra.mp3",
-        "maadurga/Durga_Story_54_3D_4D_5D.webp|||maadurga/Koi-bhet-karega-chunri-koi-lagaye-ga-tilk-shinduri.mp3"
+        "maadurga/Durga_Story_54_3D_4D_5D.webp|||maadurga/Koi-bhet-karega-chunri-koi-lagaye-ga-tilk-shinduri.mp3",
+        "maadurga/Durga_Story_28_3D_4D_5D.webp|||maadurga/Meri-Maa-Ke-Barabar-Koi-Nahi-Maa.mp3"
       ],
       "history_migrated": true,
       "pair_order": [],
@@ -13652,13 +13670,18 @@
           "image": "shreekrishna/Shree_Krishna_21.jpg",
           "ring": "shreekrishna/karm-kare-kismat-ke-bina-Yada-Yada-Hi-Dharmasya.mp3",
           "selected_utc": "2026-12-17T06:28:34.328420+00:00"
+        },
+        {
+          "image": "shreekrishna/Shree_Krishna_08_4D5D6D_image_20261013_182739.webp",
+          "ring": "shreekrishna/are-dwarpalo-kanhaiya-se-keh-do.mp3",
+          "selected_utc": "2026-12-17T18:02:04.601591+00:00"
         }
       ],
       "last_selection": {
         "folder": "shreekrishna",
-        "image": "images/shreekrishna/Shree_Krishna_21.jpg",
-        "ring": "rings/shreekrishna/karm-kare-kismat-ke-bina-Yada-Yada-Hi-Dharmasya.mp3",
-        "selected_utc": "2026-12-17T06:28:34.328420+00:00",
+        "image": "images/shreekrishna/Shree_Krishna_08_4D5D6D_image_20261013_182739.webp",
+        "ring": "rings/shreekrishna/are-dwarpalo-kanhaiya-se-keh-do.mp3",
+        "selected_utc": "2026-12-17T18:02:04.601591+00:00",
         "cycle": 0
       },
       "cycle": 0,
@@ -13816,7 +13839,8 @@
         "shreekrishna/Shree_Krishna_25.jpg|||shreekrishna/Naam-Hai-Tera-Taranhara.mp3",
         "shreekrishna/Shree_Krishna_23_4D5D6D.webp|||shreekrishna/KAnnante-radha-Radhekrishna.mp3",
         "shreekrishna/Shree_Krishna_17.jpg|||shreekrishna/Krishna-Flute-Music.mp3",
-        "shreekrishna/Shree_Krishna_21.jpg|||shreekrishna/karm-kare-kismat-ke-bina-Yada-Yada-Hi-Dharmasya.mp3"
+        "shreekrishna/Shree_Krishna_21.jpg|||shreekrishna/karm-kare-kismat-ke-bina-Yada-Yada-Hi-Dharmasya.mp3",
+        "shreekrishna/Shree_Krishna_08_4D5D6D_image_20261013_182739.webp|||shreekrishna/are-dwarpalo-kanhaiya-se-keh-do.mp3"
       ],
       "history_migrated": true,
       "pair_order": [
@@ -22150,13 +22174,18 @@
           "image": "shyambaba/shree_shyam_image_7.jpg",
           "ring": "shyambaba/ucho-rakh-nishan-shyam-ko.mp3",
           "selected_utc": "2026-12-17T06:28:52.818136+00:00"
+        },
+        {
+          "image": "shyambaba/Khatu_Shyam_0168.png",
+          "ring": "shyambaba/hum-to-teri-yaad-mein---chotu-singh-rawna.mp3",
+          "selected_utc": "2026-12-17T18:02:35.052549+00:00"
         }
       ],
       "last_selection": {
         "folder": "shyambaba",
-        "image": "images/shyambaba/shree_shyam_image_7.jpg",
-        "ring": "rings/shyambaba/ucho-rakh-nishan-shyam-ko.mp3",
-        "selected_utc": "2026-12-17T06:28:52.818136+00:00",
+        "image": "images/shyambaba/Khatu_Shyam_0168.png",
+        "ring": "rings/shyambaba/hum-to-teri-yaad-mein---chotu-singh-rawna.mp3",
+        "selected_utc": "2026-12-17T18:02:35.052549+00:00",
         "cycle": 0
       },
       "cycle": 0,
@@ -22292,7 +22321,8 @@
         "shyambaba/Shyam_Baba_15_4D_5D_6D.webp|||shyambaba/kabhi-ruthana-na-mujhse-shyam.mp3",
         "shyambaba/Khatu_Shyam_0073.png|||shyambaba/mere-khatu-wale-shyam-mere-sanware.mp3",
         "shyambaba/Shyam_Baba_34_4D_5D_6D.webp|||shyambaba/hum-tumhare-tum-hamare-baba-darash-dikhao.mp3",
-        "shyambaba/shree_shyam_image_7.jpg|||shyambaba/ucho-rakh-nishan-shyam-ko.mp3"
+        "shyambaba/shree_shyam_image_7.jpg|||shyambaba/ucho-rakh-nishan-shyam-ko.mp3",
+        "shyambaba/Khatu_Shyam_0168.png|||shyambaba/hum-to-teri-yaad-mein---chotu-singh-rawna.mp3"
       ],
       "history_migrated": true
     }
