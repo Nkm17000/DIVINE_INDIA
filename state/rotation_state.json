@@ -1667,13 +1667,23 @@
           "image": "hanumanji/Hanumanji_09.webp",
           "ring": "hanumanji/Hanuman-Chalisa-Tejashrri-Pahuja.mp3",
           "selected_utc": "2026-12-23T06:27:26.796756+00:00"
+        },
+        {
+          "image": "hanumanji/Hanuman_21.jpg",
+          "ring": "hanumanji/Lal-Langote-Me-Janme-Hamare-Veer-Hanuman.mp3",
+          "selected_utc": "2026-12-23T19:15:09.660608+00:00"
+        },
+        {
+          "image": "hanumanji/Hanumanji_55.webp",
+          "ring": "hanumanji/Huppa-Huiyya-Jai-Bajranga-Swapnil-Bandodkar-Bhakti.mp3",
+          "selected_utc": "2026-12-23T19:15:32.904876+00:00"
         }
       ],
       "last_selection": {
         "folder": "hanumanji",
-        "image": "images/hanumanji/Hanumanji_09.webp",
-        "ring": "rings/hanumanji/Hanuman-Chalisa-Tejashrri-Pahuja.mp3",
-        "selected_utc": "2026-12-23T06:27:26.796756+00:00",
+        "image": "images/hanumanji/Hanumanji_55.webp",
+        "ring": "rings/hanumanji/Huppa-Huiyya-Jai-Bajranga-Swapnil-Bandodkar-Bhakti.mp3",
+        "selected_utc": "2026-12-23T19:15:32.904876+00:00",
         "cycle": 0
       },
       "cycle": 0,
@@ -1965,7 +1975,9 @@
         "hanumanji/hanuman-3840x2160.jpg|||hanumanji/Sankat-Mochan-Mahabali-Hanuman-Serial.mp3",
         "hanumanji/Hanumanji_05.webp|||hanumanji/dheere-dheere-Ram-Ji-ka-Sath-chahie.mp3",
         "hanumanji/Hanumanji_36.webp|||hanumanji/Lal-Langote-Wale-Veer-Hanuman-Hai.mp3",
-        "hanumanji/Hanumanji_09.webp|||hanumanji/Hanuman-Chalisa-Tejashrri-Pahuja.mp3"
+        "hanumanji/Hanumanji_09.webp|||hanumanji/Hanuman-Chalisa-Tejashrri-Pahuja.mp3",
+        "hanumanji/Hanuman_21.jpg|||hanumanji/Lal-Langote-Me-Janme-Hamare-Veer-Hanuman.mp3",
+        "hanumanji/Hanumanji_55.webp|||hanumanji/Huppa-Huiyya-Jai-Bajranga-Swapnil-Bandodkar-Bhakti.mp3"
       ],
       "history_migrated": true,
       "pair_order": [
@@ -12907,13 +12919,18 @@
           "image": "maadurga/Durga_Story_26_3D_4D_5D.webp",
           "ring": "maadurga/Sada-Hoti-Hai-Jai-Jai-Kar-Maaki-Mandir-Me.mp3",
           "selected_utc": "2026-12-23T06:27:57.805271+00:00"
+        },
+        {
+          "image": "maadurga/image_20261013_165551_1.webp",
+          "ring": "maadurga/ajab_hai_teri_maya.mp3",
+          "selected_utc": "2026-12-23T19:16:07.889933+00:00"
         }
       ],
       "last_selection": {
         "folder": "maadurga",
-        "image": "images/maadurga/Durga_Story_26_3D_4D_5D.webp",
-        "ring": "rings/maadurga/Sada-Hoti-Hai-Jai-Jai-Kar-Maaki-Mandir-Me.mp3",
-        "selected_utc": "2026-12-23T06:27:57.805271+00:00",
+        "image": "images/maadurga/image_20261013_165551_1.webp",
+        "ring": "rings/maadurga/ajab_hai_teri_maya.mp3",
+        "selected_utc": "2026-12-23T19:16:07.889933+00:00",
         "cycle": 0
       },
       "cycle": 0,
@@ -13061,7 +13078,8 @@
         "maadurga/wp5235332.jpg|||maadurga/Meri-Maa-Ke-Barabar-Koi-Nahi-Jubin-Bhakti.mp3",
         "maadurga/Durga_Story_30_3D_4D_5D.webp|||maadurga/Tera-Bharosa-Tera-Sahara-Sachet-Tandon.mp3",
         "maadurga/Durga_Story_01_3D_4D_5D.webp|||maadurga/maa_durga_mantra.mp3",
-        "maadurga/Durga_Story_26_3D_4D_5D.webp|||maadurga/Sada-Hoti-Hai-Jai-Jai-Kar-Maaki-Mandir-Me.mp3"
+        "maadurga/Durga_Story_26_3D_4D_5D.webp|||maadurga/Sada-Hoti-Hai-Jai-Jai-Kar-Maaki-Mandir-Me.mp3",
+        "maadurga/image_20261013_165551_1.webp|||maadurga/ajab_hai_teri_maya.mp3"
       ],
       "history_migrated": true,
       "pair_order": [],
@@ -13928,13 +13946,18 @@
           "image": "shreekrishna/Shree_Krishna_26_4D5D6D_image_20261013_183412.webp",
           "ring": "shreekrishna/ik_arj_meri.mp3",
           "selected_utc": "2026-12-23T06:28:14.506238+00:00"
+        },
+        {
+          "image": "shreekrishna/Shree_Krishna_01.jpg",
+          "ring": "shreekrishna/KRISHNA-MALAYALAM-DEVOTIONAL.mp3",
+          "selected_utc": "2026-12-23T19:16:33.040278+00:00"
         }
       ],
       "last_selection": {
         "folder": "shreekrishna",
-        "image": "images/shreekrishna/Shree_Krishna_26_4D5D6D_image_20261013_183412.webp",
-        "ring": "rings/shreekrishna/ik_arj_meri.mp3",
-        "selected_utc": "2026-12-23T06:28:14.506238+00:00",
+        "image": "images/shreekrishna/Shree_Krishna_01.jpg",
+        "ring": "rings/shreekrishna/KRISHNA-MALAYALAM-DEVOTIONAL.mp3",
+        "selected_utc": "2026-12-23T19:16:33.040278+00:00",
         "cycle": 0
       },
       "cycle": 0,
@@ -14104,7 +14127,8 @@
         "shreekrishna/Radha Krishna’s Vibrant Holi Celebration.png|||shreekrishna/Meri-aankhon-mein-Hai-Krishna-Krishna.mp3",
         "shreekrishna/Moonlit Krishna Raas Leela.png|||shreekrishna/Kan-kya-gotu-krishana.mp3",
         "shreekrishna/Shree_Krishna_20.jpg|||shreekrishna/Us-Bansuri-wale-ki-neele-ghode-wale-ki.mp3",
-        "shreekrishna/Shree_Krishna_26_4D5D6D_image_20261013_183412.webp|||shreekrishna/ik_arj_meri.mp3"
+        "shreekrishna/Shree_Krishna_26_4D5D6D_image_20261013_183412.webp|||shreekrishna/ik_arj_meri.mp3",
+        "shreekrishna/Shree_Krishna_01.jpg|||shreekrishna/KRISHNA-MALAYALAM-DEVOTIONAL.mp3"
       ],
       "history_migrated": true,
       "pair_order": [
@@ -22498,13 +22522,18 @@
           "image": "shyambaba/11109670.jpg",
           "ring": "shyambaba/yahi-thehra-hu-mere-shyam-ye-charcha-hai.mp3",
           "selected_utc": "2026-12-23T06:28:41.517621+00:00"
+        },
+        {
+          "image": "shyambaba/Shyam_Baba_56_4D_5D_6D.webp",
+          "ring": "shyambaba/mera-shyam-aa-jata-mere-samne.mp3",
+          "selected_utc": "2026-12-23T19:16:49.586559+00:00"
         }
       ],
       "last_selection": {
         "folder": "shyambaba",
-        "image": "images/shyambaba/11109670.jpg",
-        "ring": "rings/shyambaba/yahi-thehra-hu-mere-shyam-ye-charcha-hai.mp3",
-        "selected_utc": "2026-12-23T06:28:41.517621+00:00",
+        "image": "images/shyambaba/Shyam_Baba_56_4D_5D_6D.webp",
+        "ring": "rings/shyambaba/mera-shyam-aa-jata-mere-samne.mp3",
+        "selected_utc": "2026-12-23T19:16:49.586559+00:00",
         "cycle": 0
       },
       "cycle": 0,
@@ -22652,7 +22681,8 @@
         "shyambaba/Shyam_Baba_10_4D_5D_6D.webp|||shyambaba/waha-shyam-ka-pehra-rehta-hai.mp3",
         "shyambaba/11109687.webp|||shyambaba/mere-khatu-wale-shyam-mere-sanware.mp3",
         "shyambaba/Shyam_Baba_01_4D_5D_6D.webp|||shyambaba/tere-hote-hue-sarkar-nahin-ho-sakti-meri-har.mp3",
-        "shyambaba/11109670.jpg|||shyambaba/yahi-thehra-hu-mere-shyam-ye-charcha-hai.mp3"
+        "shyambaba/11109670.jpg|||shyambaba/yahi-thehra-hu-mere-shyam-ye-charcha-hai.mp3",
+        "shyambaba/Shyam_Baba_56_4D_5D_6D.webp|||shyambaba/mera-shyam-aa-jata-mere-samne.mp3"
       ],
       "history_migrated": true
     }
