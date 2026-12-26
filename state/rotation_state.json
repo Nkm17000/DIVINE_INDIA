@@ -1727,13 +1727,23 @@
           "image": "hanumanji/Hanuman_21.jpg",
           "ring": "hanumanji/Jeemo-Jeemo-Salasar-Hanuman-Lakhbir-Singh-Lakkha-Bhajan.mp3",
           "selected_utc": "2026-12-26T06:31:58.306737+00:00"
+        },
+        {
+          "image": "hanumanji/Hanuman_14.jpg",
+          "ring": "hanumanji/Ramdut-Baldham-Ki-Babla-Mehta-Bhajan.mp3",
+          "selected_utc": "2026-12-26T17:48:34.660662+00:00"
+        },
+        {
+          "image": "hanumanji/Hanumanji_04.webp",
+          "ring": "hanumanji/Vishwas-Mera-Ye-Tute-Na-Pyare.mp3",
+          "selected_utc": "2026-12-26T17:48:50.751393+00:00"
         }
       ],
       "last_selection": {
         "folder": "hanumanji",
-        "image": "images/hanumanji/Hanuman_21.jpg",
-        "ring": "rings/hanumanji/Jeemo-Jeemo-Salasar-Hanuman-Lakhbir-Singh-Lakkha-Bhajan.mp3",
-        "selected_utc": "2026-12-26T06:31:58.306737+00:00",
+        "image": "images/hanumanji/Hanumanji_04.webp",
+        "ring": "rings/hanumanji/Vishwas-Mera-Ye-Tute-Na-Pyare.mp3",
+        "selected_utc": "2026-12-26T17:48:50.751393+00:00",
         "cycle": 0
       },
       "cycle": 0,
@@ -2037,7 +2047,9 @@
         "hanumanji/7381146.jpg|||hanumanji/Tera-Salasar-Darbar-New-Hanuman-ji-balaji-shorts-video-New.mp3",
         "hanumanji/Hanumanji_56.webp|||hanumanji/Bajrang-Baan-Lofi-Slowed-Reverb.mp3",
         "hanumanji/Hanuman_15.jpg|||hanumanji/Hanuman-Chalisa-Gulshan-Kumar.mp3",
-        "hanumanji/Hanuman_21.jpg|||hanumanji/Jeemo-Jeemo-Salasar-Hanuman-Lakhbir-Singh-Lakkha-Bhajan.mp3"
+        "hanumanji/Hanuman_21.jpg|||hanumanji/Jeemo-Jeemo-Salasar-Hanuman-Lakhbir-Singh-Lakkha-Bhajan.mp3",
+        "hanumanji/Hanuman_14.jpg|||hanumanji/Ramdut-Baldham-Ki-Babla-Mehta-Bhajan.mp3",
+        "hanumanji/Hanumanji_04.webp|||hanumanji/Vishwas-Mera-Ye-Tute-Na-Pyare.mp3"
       ],
       "history_migrated": true,
       "pair_order": [
@@ -13009,13 +13021,18 @@
           "image": "maadurga/Durga_Story_14_3D_4D_5D.webp",
           "ring": "maadurga/leke-pooja-ki-thali-manan-bhardwaj-sneha-shankar-bhakti-96833.mp3",
           "selected_utc": "2026-12-26T06:32:11.744920+00:00"
+        },
+        {
+          "image": "maadurga/image_20261013_165511.webp",
+          "ring": "maadurga/sada-hoti-hai-jay-jaikar-man-ki-mandir-me-031.mp3",
+          "selected_utc": "2026-12-26T17:49:11.534026+00:00"
         }
       ],
       "last_selection": {
         "folder": "maadurga",
-        "image": "images/maadurga/Durga_Story_14_3D_4D_5D.webp",
-        "ring": "rings/maadurga/leke-pooja-ki-thali-manan-bhardwaj-sneha-shankar-bhakti-96833.mp3",
-        "selected_utc": "2026-12-26T06:32:11.744920+00:00",
+        "image": "images/maadurga/image_20261013_165511.webp",
+        "ring": "rings/maadurga/sada-hoti-hai-jay-jaikar-man-ki-mandir-me-031.mp3",
+        "selected_utc": "2026-12-26T17:49:11.534026+00:00",
         "cycle": 0
       },
       "cycle": 0,
@@ -13169,7 +13186,8 @@
         "maadurga/Durga_Story_45_3D_4D_5D.webp|||maadurga/hey_naam_re_sab_se_b.mp3",
         "maadurga/Durga_Story_13_3D_4D_5D.webp|||maadurga/sada-hoti-hai-jay-jaikar-man-ki-mandir-me-029.mp3",
         "maadurga/Durga_Story_28_3D_4D_5D.webp|||maadurga/tere-haan-gulam-daatiye-96820.mp3",
-        "maadurga/Durga_Story_14_3D_4D_5D.webp|||maadurga/leke-pooja-ki-thali-manan-bhardwaj-sneha-shankar-bhakti-96833.mp3"
+        "maadurga/Durga_Story_14_3D_4D_5D.webp|||maadurga/leke-pooja-ki-thali-manan-bhardwaj-sneha-shankar-bhakti-96833.mp3",
+        "maadurga/image_20261013_165511.webp|||maadurga/sada-hoti-hai-jay-jaikar-man-ki-mandir-me-031.mp3"
       ],
       "history_migrated": true,
       "pair_order": [],
@@ -14066,13 +14084,18 @@
           "image": "shreekrishna/Shree_Krishna_07.jpg",
           "ring": "shreekrishna/KAnnante-radha-Radhekrishna.mp3",
           "selected_utc": "2026-12-26T06:32:53.175343+00:00"
+        },
+        {
+          "image": "shreekrishna/Shree_Krishna_52_4D5D6D.webp",
+          "ring": "shreekrishna/Saanware-ko-Dil-mein-basa-kar-to-dekho.mp3",
+          "selected_utc": "2026-12-26T17:49:36.236218+00:00"
         }
       ],
       "last_selection": {
         "folder": "shreekrishna",
-        "image": "images/shreekrishna/Shree_Krishna_07.jpg",
-        "ring": "rings/shreekrishna/KAnnante-radha-Radhekrishna.mp3",
-        "selected_utc": "2026-12-26T06:32:53.175343+00:00",
+        "image": "images/shreekrishna/Shree_Krishna_52_4D5D6D.webp",
+        "ring": "rings/shreekrishna/Saanware-ko-Dil-mein-basa-kar-to-dekho.mp3",
+        "selected_utc": "2026-12-26T17:49:36.236218+00:00",
         "cycle": 0
       },
       "cycle": 0,
@@ -14248,7 +14271,8 @@
         "shreekrishna/Shree_Krishna_30.jpg|||shreekrishna/Kanhaiya-ye-to-bata-do-mujhe.mp3",
         "shreekrishna/Krishna and Radha by the Lotus Pond.png|||shreekrishna/Radhe-Radhe-bol-Shyam-aaenge.mp3",
         "shreekrishna/Shree_Krishna_24.jpg|||shreekrishna/Vajvito-Pava-Krushna-Murari.mp3",
-        "shreekrishna/Shree_Krishna_07.jpg|||shreekrishna/KAnnante-radha-Radhekrishna.mp3"
+        "shreekrishna/Shree_Krishna_07.jpg|||shreekrishna/KAnnante-radha-Radhekrishna.mp3",
+        "shreekrishna/Shree_Krishna_52_4D5D6D.webp|||shreekrishna/Saanware-ko-Dil-mein-basa-kar-to-dekho.mp3"
       ],
       "history_migrated": true,
       "pair_order": [
@@ -22672,13 +22696,18 @@
           "image": "shyambaba/Shyam_Baba_47_4D_5D_6D.webp",
           "ring": "shyambaba/khatu-wale-shyam-ji-kamal-ho-gya.mp3",
           "selected_utc": "2026-12-26T06:33:09.774265+00:00"
+        },
+        {
+          "image": "shyambaba/11109657.jpg",
+          "ring": "shyambaba/mere-khatu-wale-shyam.mp3",
+          "selected_utc": "2026-12-26T17:50:01.561808+00:00"
         }
       ],
       "last_selection": {
         "folder": "shyambaba",
-        "image": "images/shyambaba/Shyam_Baba_47_4D_5D_6D.webp",
-        "ring": "rings/shyambaba/khatu-wale-shyam-ji-kamal-ho-gya.mp3",
-        "selected_utc": "2026-12-26T06:33:09.774265+00:00",
+        "image": "images/shyambaba/11109657.jpg",
+        "ring": "rings/shyambaba/mere-khatu-wale-shyam.mp3",
+        "selected_utc": "2026-12-26T17:50:01.561808+00:00",
         "cycle": 0
       },
       "cycle": 0,
@@ -22832,7 +22861,8 @@
         "shyambaba/Shyam_Baba_45_4D_5D_6D.webp|||shyambaba/kabhi-ruthana-na-mujhse-shyam.mp3",
         "shyambaba/Shyam_Baba_57_4D_5D_6D.webp|||shyambaba/ucho-rakh-nishan-shyam-ko.mp3",
         "shyambaba/Khatu_Shyam_0072.png|||shyambaba/shyama-preet-main-tose-laga-baitha-hoon.mp3",
-        "shyambaba/Shyam_Baba_47_4D_5D_6D.webp|||shyambaba/khatu-wale-shyam-ji-kamal-ho-gya.mp3"
+        "shyambaba/Shyam_Baba_47_4D_5D_6D.webp|||shyambaba/khatu-wale-shyam-ji-kamal-ho-gya.mp3",
+        "shyambaba/11109657.jpg|||shyambaba/mere-khatu-wale-shyam.mp3"
       ],
       "history_migrated": true
     }
